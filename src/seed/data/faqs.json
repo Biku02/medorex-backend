@@ -1,0 +1,8 @@
+[
+  { "question": "How do I order medicines on Medorex Clinic?", "answer": "Search or browse medicines, add them to your cart, upload a prescription if required, and complete checkout.", "order": 1 },
+  { "question": "Do I need a prescription for all medicines?", "answer": "No. Only medicines marked 'Prescription Required' need a valid prescription upload during checkout.", "order": 2 },
+  { "question": "How long does delivery take?", "answer": "Most orders are delivered within 24-48 hours depending on your location.", "order": 3 },
+  { "question": "Can I consult a doctor online?", "answer": "Yes, you can book an online video consultation or an in-clinic visit with any of our specialists.", "order": 4 },
+  { "question": "What is your return policy?", "answer": "Unopened medicines in original packaging can be returned within 7 days of delivery if there was a dispatch error.", "order": 5 },
+  { "question": "Is my health data secure?", "answer": "Yes, we use industry-standard encryption and never share your medical data with third parties without consent.", "order": 6 }
+]

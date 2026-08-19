@@ -1,0 +1,6 @@
+[
+  { "name": "Ananya Suresh", "role": "Verified Patient", "photo": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200", "rating": 5, "comment": "Medorex has made managing my family's health so much easier." },
+  { "name": "Karthik Iyer", "role": "Verified Patient", "photo": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200", "rating": 5, "comment": "Booked an online consultation at 11 PM and got connected within minutes." },
+  { "name": "Farah Sheikh", "role": "Verified Patient", "photo": "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=200", "rating": 4, "comment": "Love the health package checkups — detailed reports and a follow up call." },
+  { "name": "Devendra Patil", "role": "Verified Patient", "photo": "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=200", "rating": 5, "comment": "Prescription upload was simple, and the pharmacist called to confirm before dispatch." }
+]

@@ -1,0 +1,5 @@
+[
+  { "title": "Flat 25% Off", "subtitle": "On your first medicine order", "code": "MEDOREX25", "discountPercent": 25 },
+  { "title": "Free Consultation", "subtitle": "With any Full Body Checkup package", "code": "FREECONSULT", "discountPercent": 0 },
+  { "title": "Up to 40% Off", "subtitle": "On Vitamins & Supplements", "code": "VITA40", "discountPercent": 40 }
+]

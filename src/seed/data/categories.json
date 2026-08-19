@@ -1,0 +1,10 @@
+[
+  { "name": "Pain Relief", "icon": "Pill", "count": 42 },
+  { "name": "Vitamins & Supplements", "icon": "Sparkles", "count": 68 },
+  { "name": "Diabetes Care", "icon": "Droplet", "count": 25 },
+  { "name": "Heart Care", "icon": "HeartPulse", "count": 30 },
+  { "name": "Skin Care", "icon": "Sun", "count": 37 },
+  { "name": "Baby & Mother Care", "icon": "Baby", "count": 21 },
+  { "name": "Ayurveda", "icon": "Leaf", "count": 18 },
+  { "name": "Devices", "icon": "Stethoscope", "count": 14 }
+]
